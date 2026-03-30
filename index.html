@@ -1,1 +1,178 @@
-<!-- updated -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lawn Lords - Professional Lawn Care</title>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:ui-sans-serif,system-ui,sans-serif;background:#fff;color:#1f2937}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+    nav{background:#064e3b;padding:12px 16px;text-align:center;position:sticky;top:0;z-index:100}
+    nav a{color:#d1fae5;margin:0 12px;font-weight:600;font-size:.95rem}
+    nav a:hover{color:#fff}
+    .hero{background:linear-gradient(to bottom,#ecfdf5,#fff);padding:64px 16px;text-align:center}
+    .hero img{width:200px;height:200px;object-fit:contain;margin:0 auto 32px;border-radius:50%}
+    .hero h1{font-size:3rem;font-weight:800;color:#064e3b;margin-bottom:12px}
+    .hero .sub{font-size:1.25rem;color:#047857;margin-bottom:8px}
+    .hero .tagline{font-style:italic;color:#6b7280;margin-bottom:28px}
+    .hero a.cta{display:inline-flex;align-items:center;gap:8px;background:#047857;color:#fff;padding:16px 32px;border-radius:8px;font-size:1.25rem;font-weight:700}
+    .hero a.cta:hover{background:#065f46}
+    section{padding:64px 16px}
+    .container{max-width:900px;margin:0 auto}
+    h2{font-size:2rem;font-weight:800;color:#064e3b;text-align:center;margin-bottom:10px}
+    .subtitle{text-align:center;color:#6b7280;margin-bottom:40px}
+    .services-section{background:#064e3b}
+    .services-section h2{color:#fff}
+    .services-section .subtitle{color:#a7f3d0}
+    .services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+    .card{background:#fff;border-radius:12px;padding:24px;box-shadow:0 4px 12px rgba(0,0,0,.1);transition:transform .2s,box-shadow .2s}
+    .card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.15)}
+    .card .icon{font-size:1.75rem;margin-bottom:12px}
+    .card h3{font-size:1.05rem;font-weight:700;color:#064e3b;margin-bottom:4px}
+    .card p{font-size:.875rem;color:#6b7280}
+    .card .price{font-weight:700;color:#047857;font-size:.9rem;margin-top:6px}
+    .pricing-section{background:#fff}
+    .call-box{background:#ecfdf5;border:2px solid #6ee7b7;border-radius:10px;padding:16px 24px;text-align:center;margin-bottom:28px}
+    .call-box p{color:#065f46;font-weight:600}
+    .call-box a{color:#047857;font-weight:800;font-size:1.1rem}
+    .pricing-table{background:#f0fdf4;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+    .pricing-header{background:#047857;color:#fff;display:grid;grid-template-columns:1.2fr 1fr 2fr;padding:14px 16px;font-weight:700}
+    .pricing-row{display:grid;grid-template-columns:1.2fr 1fr 2fr;padding:14px 16px;border-bottom:1px solid #d1fae5;align-items:start}
+    .pricing-row:last-child{border-bottom:none}
+    .pricing-row:hover{background:#ecfdf5}
+    .pricing-row .svc{font-weight:700;color:#064e3b}
+    .pricing-row .prc{font-weight:700;color:#047857}
+    .pricing-row .det{font-size:.82rem;color:#6b7280}
+    .pricing-footer{text-align:center;margin-top:18px;color:#9ca3af;font-style:italic;font-size:.85rem}
+    .treatment-section{background:#fffbeb}
+    .treatment-list{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+    .t-item{display:flex;align-items:flex-start;padding:20px 24px;border-bottom:2px solid #d1fae5;gap:20px}
+    .t-item:last-child{border-bottom:none}
+    .step{flex-shrink:0;width:50px;height:50px;background:#047857;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;font-weight:800}
+    .t-info h3{font-weight:700;color:#064e3b}
+    .t-info .tf{color:#059669;font-weight:600;font-size:.875rem;margin-bottom:2px}
+    .t-info p{color:#4b5563;font-size:.9rem}
+    .booking-section{background:#064e3b}
+    .booking-section h2{color:#fff}
+    .booking-section .subtitle{color:#a7f3d0}
+    form{background:#fff;border-radius:12px;padding:32px;box-shadow:0 8px 24px rgba(0,0,0,.15);max-width:600px;margin:0 auto}
+    .fg{margin-bottom:18px}
+    label{display:block;font-weight:600;color:#064e3b;margin-bottom:5px;font-size:.9rem}
+    input,select,textarea{width:100%;padding:11px 14px;border:2px solid #d1fae5;border-radius:8px;font-size:1rem;font-family:inherit;outline:none}
+    input:focus,select:focus,textarea:focus{border-color:#10b981}
+    textarea{resize:vertical;min-height:90px}
+    button[type=submit]{width:100%;background:#047857;color:#fff;border:none;padding:15px;border-radius:8px;font-size:1.05rem;font-weight:700;cursor:pointer}
+    button[type=submit]:hover{background:#065f46}
+    footer{background:#064e3b;color:#fff;padding:32px 16px;text-align:center}
+    footer .fname{font-size:1.1rem;font-weight:700;margin-bottom:8px}
+    footer p{color:#a7f3d0;margin:4px 0;font-size:.9rem}
+    @media(max-width:600px){
+      .hero h1{font-size:2.2rem}
+      .pricing-header,.pricing-row{grid-template-columns:1.2fr 1fr}
+      .pricing-header .h-det,.pricing-row .det{display:none}
+      nav a{font-size:.8rem;margin:0 6px}
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a href="#services">Services</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#treatment">Schedule</a>
+  <a href="#booking">Book Now</a>
+  <a href="tel:404-862-3531">Call Us</a>
+</nav>
+<div class="hero">
+  <img src="655969270_1931285954169739_7548262058887568153_n.jpg" alt="Lawn Lords Logo" />
+  <h1>LAWN LORDS</h1>
+  <p class="sub">Professional Lawn Care</p>
+  <p class="tagline">"Where Your Lawn Reigns Supreme"</p>
+  <a href="tel:404-862-3531" class="cta">404-862-3531</a>
+</div>
+<section class="services-section" id="services">
+  <div class="container">
+    <h2>Our Services</h2>
+    <p class="subtitle">Choose the services you need for your property</p>
+    <div class="services-grid">
+      <div class="card"><div class="icon">✂️</div><h3>Grass Cutting</h3><p>Professional lawn mowing and trimming</p><p class="price">Starting at $60</p></div>
+      <div class="card"><div class="icon">🍃</div><h3>Yard Clean Up</h3><p>Seasonal cleanup, debris removal and yard restoration</p><p class="price">Starting at $150</p></div>
+      <div class="card"><div class="icon">🌿</div><h3>Hedge Trimming</h3><p>Expert trimming and shaping of hedges and shrubs</p><p class="price">$50 - $500+</p></div>
+      <div class="card"><div class="icon">🌳</div><h3>Tree Pruning</h3><p>Professional tree maintenance and pruning</p><p class="price">$100 - $1,200+</p></div>
+      <div class="card"><div class="icon">🌱</div><h3>Weed Control</h3><p>Comprehensive pre and post-emergent weed treatment</p><p class="price">$50 - $300</p></div>
+      <div class="card"><div class="icon">🪨</div><h3>Mulch Installation</h3><p>Fresh mulch for beds and landscaping areas</p><p class="price">$100 - $1,200+</p></div>
+      <div class="card"><div class="icon">⛰️</div><h3>Rock Installation</h3><p>Decorative rock and gravel installation</p><p class="price">$200 - $5,000+</p></div>
+      <div class="card"><div class="icon">🌸</div><h3>Flower Planting</h3><p>Seasonal and perennial flower bed planting</p><p class="price">$100 - $1,000+</p></div>
+      <div class="card"><div class="icon">🏡</div><h3>Landscape Borders</h3><p>Clean, defined borders for beds and pathways</p><p class="price">$150 - $2,000+</p></div>
+    </div>
+  </div>
+</section>
+<section class="pricing-section" id="pricing">
+  <div class="container">
+    <h2>Our Pricing</h2>
+    <p class="subtitle">Transparent pricing for every service we offer</p>
+    <div class="call-box">
+      <p>Call or Text Today for a Free Estimate!</p>
+      <p>Michael Jones · <a href="tel:404-862-3531">404-862-3531</a></p>
+    </div>
+    <div class="pricing-table">
+      <div class="pricing-header"><div>Service</div><div>Price Range</div><div class="h-det">Details</div></div>
+      <div class="pricing-row"><div class="svc">Grass Cutting</div><div class="prc">Starting at $60</div><div class="det">Small: $60 · Medium: $70-$90 · Large: $90-$120 · XL: $120+</div></div>
+      <div class="pricing-row"><div class="svc">Yard Clean Up</div><div class="prc">Starting at $150</div><div class="det">Seasonal cleanup, debris removal and yard restoration</div></div>
+      <div class="pricing-row"><div class="svc">Hedge Trimming</div><div class="prc">$50 - $500+</div><div class="det">Expert shaping and trimming of all hedge types</div></div>
+      <div class="pricing-row"><div class="svc">Tree Pruning</div><div class="prc">$100 - $1,200+</div><div class="det">Professional pruning for health and appearance</div></div>
+      <div class="pricing-row"><div class="svc">Weed Control</div><div class="prc">$50 - $300</div><div class="det">Pre and post-emergent weed treatment</div></div>
+      <div class="pricing-row"><div class="svc">Mulch Installation</div><div class="prc">$100 - $1,200+</div><div class="det">Fresh mulch for beds and landscaping areas</div></div>
+      <div class="pricing-row"><div class="svc">Rock Installation</div><div class="prc">$200 - $5,000+</div><div class="det">Decorative rock and gravel installation</div></div>
+      <div class="pricing-row"><div class="svc">Flower Planting</div><div class="prc">$100 - $1,000+</div><div class="det">Seasonal and perennial flower bed planting</div></div>
+      <div class="pricing-row"><div class="svc">Landscape Borders</div><div class="prc">$150 - $2,000+</div><div class="det">Clean, defined borders for beds and pathways</div></div>
+    </div>
+    <p class="pricing-footer">"Where Your Lawn Reigns Supreme" - Prices vary based on property size and condition.</p>
+  </div>
+</section>
+<section class="treatment-section" id="treatment">
+  <div class="container">
+    <h2>Lawn Treatment Schedule</h2>
+    <p class="subtitle">6-Application Plan: For a healthy, weed-free lawn year-round, we recommend 6 seasonal applications.</p>
+    <div class="treatment-list">
+      <div class="t-item"><div class="step">1</div><div class="t-info"><h3>Early Spring</h3><p class="tf">Feb-Mar</p><p>Pre-emergent + Fertilizer (crabgrass prevention)</p></div></div>
+      <div class="t-item"><div class="step">2</div><div class="t-info"><h3>Late Spring</h3><p class="tf">Apr-May</p><p>Broadleaf Weed Control + Fertilizer</p></div></div>
+      <div class="t-item"><div class="step">3</div><div class="t-info"><h3>Early Summer</h3><p class="tf">Jun</p><p>Spot Weed Control + Balanced Fertilizer</p></div></div>
+      <div class="t-item"><div class="step">4</div><div class="t-info"><h3>Late Summer</h3><p class="tf">Jul-Aug</p><p>Grub Control or Surface Insecticide (optional)</p></div></div>
+      <div class="t-item"><div class="step">5</div><div class="t-info"><h3>Early Fall</h3><p class="tf">Sep</p><p>Overseed (if needed) + Starter Fertilizer</p></div></div>
+      <div class="t-item"><div class="step">6</div><div class="t-info"><h3>Late Fall</h3><p class="tf">Oct-Nov</p><p>Winterizer Fertilizer + Broadleaf Weed Touch-up</p></div></div>
+    </div>
+  </div>
+</section>
+<section class="booking-section" id="booking">
+  <div class="container">
+    <h2>Book a Service</h2>
+    <p class="subtitle">Fill out the form and we'll get back to you shortly</p>
+    <form onsubmit="handleSubmit(event)">
+      <div class="fg"><label>Full Name</label><input type="text" placeholder="Your name" required /></div>
+      <div class="fg"><label>Phone Number</label><input type="tel" placeholder="Your phone number" required /></div>
+      <div class="fg"><label>Email Address</label><input type="email" placeholder="your@email.com" /></div>
+      <div class="fg"><label>Service Needed</label><select><option value="">Select a service...</option><option>Grass Cutting</option><option>Yard Clean Up</option><option>Hedge Trimming</option><option>Tree Pruning</option><option>Weed Control</option><option>Mulch Installation</option><option>Rock Installation</option><option>Flower Planting</option><option>Landscape Borders</option><option>Multiple Services</option></select></div>
+      <div class="fg"><label>Additional Details</label><textarea placeholder="Tell us about your yard, preferred dates, any special requests..."></textarea></div>
+      <button type="submit">Request Free Estimate</button>
+    </form>
+  </div>
+</section>
+<footer>
+  <div class="fname">LAWN LORDS - Professional Lawn Care</div>
+  <p>Michael Jones · <a href="tel:404-862-3531" style="color:#6ee7b7;font-weight:700;">404-862-3531</a></p>
+  <p style="margin-top:10px;font-style:italic;">"Where Your Lawn Reigns Supreme"</p>
+  <p style="margin-top:6px;color:#6b7280;font-size:.8rem;">Serving the community with excellence and professionalism</p>
+</footer>
+<script>
+function handleSubmit(e){
+  e.preventDefault();
+  const btn=e.target.querySelector('button');
+  btn.textContent="Request Sent! We'll contact you soon.";
+  btn.style.background='#059669';
+  btn.disabled=true;
+}
+</script>
+</body>
+</html>
